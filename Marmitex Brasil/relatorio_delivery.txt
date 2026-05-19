@@ -1,0 +1,12 @@
+=====================================
+RELATÓRIO ANALÍTICO DELIVERY
+=====================================
+
+Total de Pedidos: 25
+Total de Vendas: R$ 1018.30
+Ticket Médio: R$ 40.73
+Tempo Médio de Entrega: 37.17 min
+Taxa de Cancelamento: 8.00%
+Horário de Pico: 11h
+Desperdício Total: 31
+Média de Desperdício: 1.24
